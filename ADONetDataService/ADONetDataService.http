@@ -1,0 +1,6 @@
+@ADONetDataService_HostAddress = http://localhost:5110
+
+GET {{ADONetDataService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
